@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="about_pic">
+    <file>校徽.jpg</file>
+  </qresource>
+</RCC>
